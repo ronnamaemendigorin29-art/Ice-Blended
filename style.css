@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0014, #1a002b);
+    color: #fff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(255, 0, 150, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #ff4dcb;
+}
+
+nav h1 {
+    color: #ff4dcb;
+    text-shadow: 0 0 10px #ff4dcb;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4dcb;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('images/cafe.jpg') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 55px;
+    color: #ff4dcb;
+    text-shadow: 0 0 20px #ff4dcb;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SECTION */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* CARD */
+.card {
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    width: 260px;
+    background: rgba(255, 0, 150, 0.08);
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff4dcb44;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px #ff4dcb;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+/* FORM */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: transparent;
+    border: 1px solid #ff4dcb;
+    color: #fff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ff4dcb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1aa6;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ff4dcb;
+}
